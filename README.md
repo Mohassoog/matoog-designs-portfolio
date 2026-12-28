@@ -1,34 +1,26 @@
-# Portfolio Images
+# Matoog Designs
 
-This folder contains the portfolio images for Matoog Designs website.
+موقع شخصي بصفحة واحدة لخدمات التصميم الجرافيكي وتطوير المواقع: الخدمات، الأعمال، الأسعار، الأسئلة الشائعة، ونموذج التواصل.
 
-## Required Images
+## التقنيات
 
-Please upload the following images with these exact names:
+HTML وCSS وJavaScript بدون إطار عمل، مع `manifest.json` و`sw.js`.
 
-1. **profile-photo.jpg** - Matoog's professional profile photo
-2. **fastgo-express.jpg** - FASTGO EXPRESS Home Delivery Service design
-3. **kigali-food-beverage.jpg** - KIGALI FOOD & BEVERAGE Catering Services design  
-4. **borcelle-resto.jpg** - BORCELLE RESTO Fresh Juice Promotion design
-5. **borcelle-barber.jpg** - BORCELLE BARBER SHOP advertisement design
+## التشغيل
 
-## Image Requirements
+```bash
+python -m http.server 8000
+```
 
-- **Format**: JPG or PNG
-- **Size**: Recommended 800x600 pixels or larger
-- **Quality**: High quality, clear images
-- **File Size**: Optimize for web (under 500KB each)
+ثم افتح `http://localhost:8000`.
 
-## How to Upload
+## الملفات
 
-1. Save your design images with the exact names listed above
-2. Place them in this `images/` folder
-3. Make sure the file extensions match (.jpg or .png)
+| الملف | المحتوى |
+|---|---|
+| `index.html` | الصفحة الرئيسية |
+| `styles.css` و`script.js` | التنسيق والتفاعل |
+| `404.html` | صفحة الخطأ |
+| `project-1.jpg` إلى `project-6.jpg` | صور الأعمال |
 
-## Image Optimization
-
-For best performance, consider:
-- Compressing images for web
-- Using WebP format if possible
-- Maintaining aspect ratio
-- Ensuring good contrast for overlay text 
+النسخة الأحدث من أعمالي في [matoog-portfolio](https://github.com/Mohassoog/matoog-portfolio).
