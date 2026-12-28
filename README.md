@@ -21,6 +21,6 @@ python -m http.server 8000
 | `index.html` | الصفحة الرئيسية |
 | `styles.css` و`script.js` | التنسيق والتفاعل |
 | `404.html` | صفحة الخطأ |
-| `project-1.jpg` إلى `project-6.jpg` | صور الأعمال |
+| `images/` | الصورة الشخصية وصور الأعمال |
 
 النسخة الأحدث من أعمالي في [matoog-portfolio](https://github.com/Mohassoog/matoog-portfolio).

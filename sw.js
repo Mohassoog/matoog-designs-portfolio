@@ -7,7 +7,6 @@ const urlsToCache = [
     '404.html',
     'manifest.json',
     'images/profile-photo.jpg',
-    'images/placeholder.png',
     'images/og-image.jpg',
     'images/favicon.ico',
     'images/apple-touch-icon.png',
